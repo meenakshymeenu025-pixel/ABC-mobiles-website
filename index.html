@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Mobiles — Sales | Service | Accessories | Pulayanarkotta, Trivandrum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Link modular style sheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <div class="logo-lock" onclick="window.scrollTo(0,0)">
+      <span class="abc config-brand-abc">ABC</span><span class="mob config-brand-mob">MOBILES</span>
+    </div>
+    <nav class="links">
+      <a href="#services">Repair Services</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Visit Us</a>
+    </nav>
+    <button class="nav-cta whatsapp-trigger" data-service="General Enquiry">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+      Enquire Now
+    </button>
+    <button class="burger" id="burger-btn" aria-label="Open mobile menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAVIGATION DRAWER -->
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<div class="mobile-drawer" id="mobile-drawer">
+  <button class="drawer-close" id="drawer-close" aria-label="Close mobile menu">&times;</button>
+  <div class="drawer-logo-lock">
+    <span class="abc config-brand-abc">ABC</span><span class="mob config-brand-mob">MOBILES</span>
+  </div>
+  <nav class="drawer-links">
+    <a href="#services" class="drawer-link-item">Repair Services</a>
+    <a href="#accessories" class="drawer-link-item">Accessories</a>
+    <a href="#why" class="drawer-link-item">Why Us</a>
+    <a href="#contact" class="drawer-link-item">Visit Us</a>
+  </nav>
+  <button class="btn btn-primary whatsapp-trigger drawer-cta" data-service="General Enquiry">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+    Chat on WhatsApp
+  </button>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-content">
+      <span class="eyebrow" id="config-hero-eyebrow">Pulayanarkotta · Thiruvananthapuram</span>
+      <h1>
+        <span class="l1" id="config-hero-l1">ABC</span><span class="l2" id="config-hero-l2">MOBILES</span>
+      </h1>
+      <div class="tagline-strip" id="config-tagline-strip"><b>Sales</b><b>Service</b><b>Accessories</b></div>
+      <p class="sub" id="config-hero-sub">Your complete mobile solution — genuine accessories, expert repairs, and everyday mobile services, all under one roof. Walk in or reach us on WhatsApp for a quick quote.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary whatsapp-trigger" data-service="General Enquiry">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+          Chat on WhatsApp
+        </button>
+        <a href="#" class="btn btn-outline config-phone-href">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REPAIR SERVICES SECTION -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Repair & Technical</span>
+        <h2>Mobile Repair Services</h2>
+      </div>
+      <p>Search or browse our repair catalog. Tap any service to initiate a quick quote request details workflow.</p>
+    </div>
+
+    <!-- Live Search Bar -->
+    <div class="search-wrap">
+      <input type="text" id="service-search" placeholder="Search for display, battery, buttons, unlocks...">
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <div class="service-grid" id="repair-grid">
+      <!-- Generated dynamically from config.js by app.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ACCESSORIES SECTION -->
+<section class="section alt" id="accessories">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Everyday Essentials</span>
+        <h2>Accessories & More</h2>
+      </div>
+      <p>From tempered glass to custom mobile skins, check out our collections or complete recharges/transfers at our shop.</p>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="filter-tabs" id="filter-tabs">
+      <button class="tab-btn active" data-category="all">All Items</button>
+      <button class="tab-btn" data-category="protection">Device Protection</button>
+      <button class="tab-btn" data-category="customization">Style & Custom</button>
+      <button class="tab-btn" data-category="power">Power & Cables</button>
+      <button class="tab-btn" data-category="services">Shop Services</button>
+    </div>
+
+    <div class="acc-grid" id="acc-grid">
+      <!-- Generated dynamically from config.js by app.js -->
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT BOOKING RIBBON -->
+<section class="ribbon-section">
+  <div class="wrap">
+    <div class="ribbon">
+      <div>
+        <h3>Book Your Repair Appointment</h3>
+        <p>Skip the queue — message us your issue and walk in when your priority slot is scheduled.</p>
+      </div>
+      <button class="btn btn-primary whatsapp-trigger" data-service="Appointment Booking">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+        Book Appointment
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US SECTION -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Why Us</span>
+        <h2>Trusted Locally</h2>
+      </div>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="n">01</div>
+        <h4>Genuine Parts</h4>
+        <p>Only original and OEM-grade replacement parts are used, backed by post-service warranty coverages on select repairs.</p>
+      </div>
+      <div class="why-item">
+        <div class="n">02</div>
+        <h4>Same-Day Fixes</h4>
+        <p>Most common issues like broken displays, battery drain, and loose charge ports are resolved within hours of walking in.</p>
+      </div>
+      <div class="why-item">
+        <div class="n">03</div>
+        <h4>All Brands Covered</h4>
+        <p>Expert technicians capable of working on all brands, including Apple, Samsung, OnePlus, Xiaomi, Realme, and others.</p>
+      </div>
+      <div class="why-item">
+        <div class="n">04</div>
+        <h4>All-in-One Counter</h4>
+        <p>Get repairs, protective cases, chargers, custom skins, recharges, and money transfers in a single visits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT & MAP SECTION -->
+<section class="section alt" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Visit / Reach Us</span>
+        <h2>Find Our Store</h2>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div>
+          <h3>Get in Touch</h3>
+          <div class="contact-info-list">
+            <div class="contact-row">
+              <div class="ic">📍</div>
+              <div>
+                <div class="label">Location</div>
+                <div class="value" id="config-contact-location">Pulayanarkotta, Thiruvananthapuram, Kerala</div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="ic">☎️</div>
+              <div>
+                <div class="label">Call Directly</div>
+                <div class="value">
+                  <a href="#" class="config-phone-href config-phone-text">+91 79949 37233</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="ic">💬</div>
+              <div>
+                <div class="label">WhatsApp Support</div>
+                <div class="value">
+                  <a href="#" class="whatsapp-trigger config-wa-label" data-service="General Enquiry">+91 79949 37233</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="ic">🕘</div>
+              <div>
+                <div class="label">Working Hours</div>
+                <div class="value" id="config-contact-hours">Monday – Saturday, 9:00 AM – 9:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <button class="social-pill wa whatsapp-trigger" data-service="General Enquiry">💬 WhatsApp</button>
+          <a href="#" target="_blank" rel="noopener" class="social-pill ig config-ig-link">📷 Instagram</a>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe src="" id="config-map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-row">
+    <div class="logo-lock" onclick="window.scrollTo(0,0)">
+      <span class="abc config-brand-abc">ABC</span><span class="mob config-brand-mob">MOBILES</span>
+    </div>
+    <div class="foot-links">
+      <a href="#services">Repairs</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#contact">Contact</a>
+      <a href="#" target="_blank" rel="noopener" class="config-ig-link">Instagram</a>
+    </div>
+    <p id="config-footer-address-hours">Pulayanarkotta, Thiruvananthapuram &middot; Mon–Sat 9AM–9PM</p>
+  </div>
+</footer>
+
+<!-- STICKY FLOATING ACTION WHATSAPP -->
+<button class="fab whatsapp-trigger" data-service="General Enquiry" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.82 14.18c-.24.68-1.2 1.25-1.65 1.29-.44.04-.88.2-2.83-.57-2.5-1-4.06-3.54-4.18-3.71-.12-.17-1.03-1.37-1.03-2.62s.65-1.86.88-2.11c.24-.25.53-.31.71-.31.18 0 .36 0 .51.01.16.01.37-.06.58.44.22.52.75 1.83.82 1.97.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.32.39-.46.52-.16.15-.33.32-.14.65.19.33.85 1.4 1.82 2.27.97.87 1.78 1.14 2.03 1.26.25.12.4.1.55-.07.15-.17.65-.76.82-1.02.17-.26.34-.22.58-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.66-.18 1.34z"/>
+  </svg>
+</button>
+
+<!-- DYNAMIC ENQUIRY MODAL -->
+<div class="modal-overlay" id="enquiry-modal">
+  <div class="modal-card">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+    <h3>Enquire: <span id="modal-service-title">General Enquiry</span></h3>
+    <p class="modal-desc">Fill out this quick form and click submit. We'll automatically generate your formatted message to WhatsApp.</p>
+    <form id="enquiry-form">
+      <input type="hidden" id="form-service-name">
+      
+      <div class="form-group" id="group-device">
+        <label for="form-device-model">Device Model *</label>
+        <input type="text" id="form-device-model" placeholder="e.g., iPhone 14 Pro, Samsung Galaxy M52" required>
+      </div>
+
+      <div class="form-group">
+        <label for="form-details" id="label-details">What seems to be the issue? *</label>
+        <textarea id="form-details" rows="3" placeholder="Describe the problem, screen crack, battery issue, or product you need..." required></textarea>
+      </div>
+
+      <div class="form-group" id="group-datetime" style="display: none;">
+        <label for="form-appointment-time">Preferred Appointment Date & Time *</label>
+        <input type="datetime-local" id="form-appointment-time">
+      </div>
+
+      <div class="form-group">
+        <label for="form-user-name">Your Name (Optional)</label>
+        <input type="text" id="form-user-name" placeholder="e.g., Rahul K.">
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px; height:16px; margin-bottom:-2px;"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+        Send to WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- Load Core Modules -->
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
