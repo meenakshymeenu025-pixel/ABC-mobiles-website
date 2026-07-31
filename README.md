@@ -82,33 +82,6 @@ No changes to the HTML are required when updating store information.
 - Money Transfer Services
 
 ---
-
-## 🚀 Getting Started
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/abc-mobiles.git
-```
-
-2. Open the project folder.
-
-3. Open **index.html** in your web browser.
-
-No additional setup or installation is required.
-
----
-
-## 🌐 Live Demo
-
-After enabling GitHub Pages, the website will be available at:
-
-```
-https://your-username.github.io/abc-mobiles/
-```
-
----
-
 ## 📄 License
 
 This project was developed for educational and portfolio purposes.
